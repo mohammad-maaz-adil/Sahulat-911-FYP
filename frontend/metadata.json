@@ -1,0 +1,7 @@
+{
+  "name": "Sahulat 911 - Emergency Services Management",
+  "description": "A mission-critical emergency response dashboard with real-time tracking, heatmap analytics, 2FA security, and administrative oversight.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

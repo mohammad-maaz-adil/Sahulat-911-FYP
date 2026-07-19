@@ -1,0 +1,139 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    /* PERFORMANCE: System font fallbacks prevent layout shift during font loading */
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background-color: #06100c;
+    color: #e2e8f0;
+    overflow-x: hidden;
+}
+
+.font-mono {
+    /* PERFORMANCE: Monospace fallbacks for JetBrains Mono */
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* Custom Tactical Tooltip styling */
+.custom-leaflet-tooltip {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.custom-leaflet-tooltip:before {
+    display: none !important;
+}
+
+/* Custom Tactical Popup styling */
+.custom-leaflet-popup .leaflet-popup-content-wrapper {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.custom-leaflet-popup .leaflet-popup-content {
+    margin: 0 !important;
+    width: auto !important;
+}
+
+.custom-leaflet-popup .leaflet-popup-tip {
+    background: #0b1411 !important;
+    border: 1px solid rgba(16, 185, 129, 0.2) !important;
+}
+
+.custom-leaflet-popup .leaflet-popup-close-button {
+    color: #10b981 !important;
+    font-size: 20px !important;
+    top: 10px !important;
+    right: 10px !important;
+    z-index: 100 !important;
+}
+
+.leaflet-tooltip-top:before {
+    border-top-color: transparent !important;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b1411;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #10b981;
+    border-radius: 8px;
+    border: 3px solid #0b1411; /* Adds padding inside the track */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #059669;
+}
+
+/* Scrollbar Buttons (Arrows) */
+::-webkit-scrollbar-button:single-button {
+    background-color: #0b1411;
+    display: block;
+    height: 14px;
+    width: 12px;
+}
+
+/* Up Arrow */
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='%2310b981'><polygon points='50,20 80,80 20,80'/></svg>");
+    background-size: 8px;
+    background-position: center 4px;
+    background-repeat: no-repeat;
+}
+::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='%23059669'><polygon points='50,20 80,80 20,80'/></svg>");
+}
+
+/* Down Arrow */
+::-webkit-scrollbar-button:single-button:vertical:increment {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='%2310b981'><polygon points='20,20 80,20 50,80'/></svg>");
+    background-size: 8px;
+    background-position: center 2px;
+    background-repeat: no-repeat;
+}
+::-webkit-scrollbar-button:single-button:vertical:increment:hover {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='%23059669'><polygon points='20,20 80,20 50,80'/></svg>");
+}
+
+/* Firefox scrollbar support */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #10b981 #0b1411;
+}
+
+.bg-glass {
+    background: rgba(13, 31, 23, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(16, 185, 129, 0.1);
+}
+
+.glow-emerald {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+}
+
+.glow-rose {
+    box-shadow: 0 0 20px rgba(244, 63, 94, 0.3);
+}
+
+@keyframes pulse-soft {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+.animate-pulse-soft {
+    animation: pulse-soft 2s infinite ease-in-out;
+}
+
+

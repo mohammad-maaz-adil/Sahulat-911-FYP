@@ -1,0 +1,32 @@
+{
+  "name": "sahulat-911-backend",
+  "version": "1.0.0",
+  "description": "Backend for Sahulat 911",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "vercel-build": "echo Build complete"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.2.1",
+    "express-validator": "^7.3.1",
+    "gridfs-stream": "^1.1.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongo-sanitize": "^1.1.0",
+    "mongoose": "^7.6.3",
+    "multer": "^1.4.4",
+    "multer-gridfs-storage": "^5.0.2",
+    "nodemailer": "^7.0.12",
+    "socket.io": "^4.8.3",
+    "twilio": "^6.0.2",
+    "uuid": "^13.0.0"
+  }
+}
